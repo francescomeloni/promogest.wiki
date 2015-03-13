@@ -1,0 +1,1 @@
+![schema DB](http://www.promogest.me/templates/media/dbschema.png)
